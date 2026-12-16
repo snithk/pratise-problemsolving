@@ -46,6 +46,7 @@ def largest_palidromlic_substring(a:str):
         b=""
         for j in range(i+1,len(a)):
             two_poniter_palidrom(a[i:j])
+            
 
 #find the largest commom prefix in the given 
 a=['flower','flex','float']
